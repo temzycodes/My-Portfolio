@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender-50: #F5F0FF;
+  --color-lavender-200: #E4D6FF;
+  --color-violet: #6D3FD8;
+  --color-violet-bright: #8B5CF6;
+  --color-violet-soft: #C4B5FD;
+  --color-plum: #2E1F4D;
+  --color-lilac: #F0ABFC;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+ .font-space-mono {
+  font-family: 'Space Mono', monospace;
+}
+
+@layer base {
+  body {
+    @apply font-body;
+  }
+}
