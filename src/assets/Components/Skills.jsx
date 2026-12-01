@@ -11,8 +11,8 @@ import {
 import {Laptop, Palette, Wrench} from "lucide-react"
 const Skills = () => {
   return (
-    <section id='skills'>
-      <div className='px-16 lg:px-20 py-12 min-h-[250px] bg-lavender-50 block lg:flex items-center justify-center gap-8'>
+    <section id='skills' className='scroll-mt-[60px]'>
+      <div className='px-5 sm:px-10 lg:px-20 py-12 lg:py-16 min-h-[250px] bg-lavender-50 block lg:flex justify-center gap-8'>
           <div className="lg:w-1/3">
             <span className='bg-plum text-lilac font-body rounded-md w-[120px] h-[40px] flex items-center justify-center'>My Skills</span>
             <h1 className='text-plum font-heading font-bold lg:text-4xl text-2xl mt-[20px]'>Tools I Work <span className='text-violet'>With</span></h1>

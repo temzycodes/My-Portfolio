@@ -4,7 +4,7 @@ import dammyImage from "../../assets/dammy_image.png"
 
 const Projects = () => {
   return (
-    <section id='projects'>
+    <section id='projects' className='scroll-mt-[60px]'>
       <div className='px-5 sm:px-10 lg:px-20 py-12 lg:py-16 bg-white'>
         <h1 className='font-heading font-bold text-3xl sm:text-4xl text-violet'>
           Selected Work

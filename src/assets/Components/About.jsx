@@ -4,8 +4,8 @@ import {ChartNoAxesCombined} from "lucide-react"
 
 const About = () => {
   return (
-    <section id='about'>
-      <div className='px-16 lg:px-20 py-12 min-h-[500px] bg-[#E4D6FF] flex flex-col items-center justify-center gap-y-5'>
+    <section id='about' className='scroll-mt-[60px]'>
+      <div className='px-5 sm:px-10 lg:px-20 py-12 lg:py-16 bg-[#E4D6FF] flex flex-col justify-center gap-y-5'>
         <div className='bg-plum text-lilac font-body rounded-md w-[170px] h-[40px] flex items-center justify-center'>GET TO KNOW ME</div>
           <h1 className='text-plum font-heading font-bold lg:text-4xl text-2xl'>The person behind the <span className='text-violet'>code</span></h1>
           <p className='text-gray-500 lg:max-w-[600px] text-center'>I'm Treasure, a curious mind passionate about technology, creativity and building meaningful digital experiences. I'm constantly learning, experimenting and exploring new ways to turn challenges into practical solutions.</p>
