@@ -7,9 +7,9 @@ const Hero = () => {
         <h1 className="text-3xl md:text-5xl lg:text-7xl font-heading font-bold text-[#2E1F4D]">Treasure<strong className="text-violet">.</strong></h1>
         <p className="text-xl md:text-2xl lg:text-3xl font-space-mono pt-[30px]">Software Engineering Student & <span className="text-violet">Frontend Developer</span></p>
         <p className="text-gray-500 text-lg amt-[30px]">I build responsive, user-friendly web experiences.</p>
-        <div className="flex gap-2 mt-[30px]">
-          <a href="#projects"><button className="w-[160px] h-[45px] bg-violet text-white rounded-md hover:bg-lavender-200 hover:text-violet">View my projects</button></a>
-          <a href="#contact"><button className="w-[150px] h-[45px] bg-transparent border border-violet rounded-md hover:bg-lilac hover:border-none">Let's Connect</button></a>
+        <div className="flex flex-col sm:flex-row gap-2 mt-[30px]">
+          <a href="#projects"><button className="w-full sm:w-[160px] h-[45px] bg-violet text-white rounded-md hover:bg-lavender-200 hover:text-violet">View my projects</button></a>
+          <a href="#contact"><button className="w-full sm:w-[150px] h-[45px] bg-transparent border border-violet rounded-md hover:bg-lilac hover:border-none">Let's Connect</button></a>
         </div>
         
       </div>

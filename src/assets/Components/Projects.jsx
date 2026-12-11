@@ -20,7 +20,7 @@ const Projects = () => {
                 An e-commerce website for home appliances with product browsing and other shopping features.
               </p>
               <div className='flex flex-wrap justify-center gap-2 mt-5'>
-                <span className='rounded-full px-4 py-1.5 bg-lilac text-gray-600 text-sm'>React</span>
+                <span className='rounded-full px-4 py-1.5 bg-l2ilac text-gray-600 text-sm'>React</span>
                 <span className='rounded-full px-4 py-1.5 bg-lilac text-gray-600 text-sm'>Tailwind CSS</span>
               </div>
               <a href='https://homepro-one.vercel.app/' target="_blank" rel="noopener noreferrer"className='mt-auto pt-6'>
